@@ -1,103 +1,39 @@
-✅ TASK B — DEFECT LOGGING (GitHub Issues Format)
+✔ Revised R2 & R3
 
-Below are 10 properly structured issues.
+R2 (Rewritten):
+The system shall prevent course registration after the official registration deadline, except during a 3-day late registration period approved by the university administration.
 
-🐞 Issue 1
+✔ Revised R5 & R16
 
-Title: Conflict between registration deadline rules
-Requirement ID: R2, R3
-Defect Type: Inconsistency
-Description: R2 prohibits registration after deadline, while R3 allows late registration for 3 days.
-Impact: System logic confusion and incorrect implementation.
-Suggested Fix: Modify R2 to state “except during approved late registration period.”
-Priority: High
+R5 (Rewritten):
+If a course has reached maximum capacity, the system shall prevent direct enrollment and allow students to join a waitlist.
 
-🐞 Issue 2
+✔ Revised R7 & R8
 
-Title: Seat availability conflict
-Requirement ID: R4, R5, R16
-Defect Type: Inconsistency
-Description: System allows registration even when seats are full while also supporting waitlisting.
-Impact: Over-enrollment or unclear enrollment logic.
-Suggested Fix: Allow waitlisting only when seats are full.
-Priority: High
+R7 (Rewritten):
+The system shall prevent course registration if prerequisites are not met unless an instructor submits electronic approval in the system.
 
-🐞 Issue 3
+✔ Revised R9 & R10
 
-Title: Prerequisite override unclear
-Requirement ID: R7, R8
-Defect Type: Inconsistency
-Description: One rule blocks registration, another allows override without process definition.
-Impact: Business rule confusion.
-Suggested Fix: Define instructor approval workflow.
-Priority: High
+R9 (Rewritten):
+The system shall prevent students from registering for courses with overlapping schedules unless one of the courses is designated as fully online (asynchronous).
 
-🐞 Issue 4
+✔ Revised R11 & R12
 
-Title: Schedule conflict exception unclear
-Requirement ID: R9, R10
-Defect Type: Inconsistency
-Description: Conflict prevention contradicts online exception.
-Impact: Incorrect validation logic.
-Suggested Fix: Define conflict rule with exception clause.
-Priority: Medium
+R11 (Rewritten):
+The system shall limit student registration to 18 credit hours per semester. Students may register up to 24 credit hours only after advisor approval recorded in the system.
 
-🐞 Issue 5
+✔ Revised R6
 
-Title: Credit limit rule incomplete
-Requirement ID: R11, R12
-Defect Type: Incompleteness
-Description: Approval workflow not defined.
-Impact: System cannot enforce correct credit limits.
-Suggested Fix: Add advisor approval process definition.
-Priority: Medium
+R6 (Rewritten):
+The system shall send an email confirmation to the student within 1 minute after successful course registration.
 
-🐞 Issue 6
+✔ Revised R13–R15
 
-Title: Confirmation method undefined
-Requirement ID: R6
-Defect Type: Incompleteness
-Description: No method or timing specified.
-Impact: Difficult to test.
-Suggested Fix: Specify email within 1 minute.
-Priority: Medium
+R13 (Rewritten):
+Students shall be allowed to drop courses until the end of Academic Week 6. After Week 2, a fixed drop fee of $50 shall be charged. No drops shall be allowed after Week 6.
 
-🐞 Issue 7
+✔ Revised R20
 
-Title: Drop deadline unclear
-Requirement ID: R13, R15
-Defect Type: Inconsistency
-Description: Drop deadline not clearly defined.
-Impact: Students may be blocked incorrectly.
-Suggested Fix: Define a single drop deadline date.
-Priority: High
-
-🐞 Issue 8
-
-Title: Drop fee not specified
-Requirement ID: R14
-Defect Type: Incompleteness
-Description: Fee amount and calculation missing.
-Impact: Financial miscalculation.
-Suggested Fix: Specify fixed fee or percentage.
-Priority: Medium
-
-🐞 Issue 9
-
-Title: Priority enrollment undefined
-Requirement ID: R19
-Defect Type: Ambiguity
-Description: “Final-year” not defined.
-Impact: Wrong priority assignment.
-Suggested Fix: Define based on earned credit hours.
-Priority: Medium
-
-🐞 Issue 10
-
-Title: Performance requirement not measurable
-Requirement ID: R20
-Defect Type: Unverifiable
-Description: “Register quickly” is subjective.
-Impact: Cannot test system performance.
-Suggested Fix: Define response time under 3 seconds.
-Priority: High
+R20 (Rewritten):
+The system shall process course registration requests within 3 seconds for 95% of transactions under normal load conditions.
